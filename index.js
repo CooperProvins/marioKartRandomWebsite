@@ -9,10 +9,13 @@ function showGrid(whichButton) {
   }
 
   for (let i = 0; i < 3; i++){
-    for (let j = 0; j < 8; j++){
+    for (let j = 0; j < 6; j++){
       text += Math.floor(Math.random()*maxRandom) + ", ";
     }
     text += "\n";
+  }
+  for (let i = 0; i < 4; i++){
+      text += Math.floor(Math.random()*maxRandom) + ", ";
   }
   text = text.slice(0, -3);
 
