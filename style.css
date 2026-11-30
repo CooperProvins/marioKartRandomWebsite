@@ -44,7 +44,7 @@ main {
 #mainContent p {
     white-space: pre-line;
     font-size: 2rem;
-    padding: 0.5rem;
+    padding: 1rem;
     text-align: center;
 }
 .roundedContainer {
