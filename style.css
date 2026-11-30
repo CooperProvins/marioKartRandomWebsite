@@ -45,6 +45,7 @@ main {
     white-space: pre-line;
     font-size: 2rem;
     padding: 0.5rem;
+    text-align: center;
 }
 .roundedContainer {
     outline: 0.25rem solid var(--color-outline);
