@@ -17,7 +17,7 @@ function showGrid(whichButton) {
   for (let i = 0; i < 4; i++){
       text += Math.floor(Math.random()*maxRandom) + ", ";
   }
-  text = text.slice(0, -1);
+  text = text.slice(0, -2);
 
   if (document.getElementById("textGrid") === null){
     var textGrid = document.createElement("p");
